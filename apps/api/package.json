@@ -2,6 +2,7 @@
 	"name": "@sharable/scanner-api",
 	"version": "0.1.0",
 	"private": true,
+	"license": "Apache-2.0",
 	"type": "module",
 	"description": "Stateless Hono API for Sharable Security Scanner (AWS Lambda + local Node server)",
 	"scripts": {

@@ -1,6 +1,7 @@
 {
-	"name": "shareablework-scanner",
+	"name": "scanner",
 	"private": true,
+	"license": "Apache-2.0",
 	"type": "module",
 	"description": "Sharable Security Scanner for vibe-coded apps (Lovable, Bolt, v0, Replit, Supabase)",
 	"engines": {

@@ -1,4 +1,4 @@
-# Sharable Security Scanner (`shareablework-scanner`)
+# Sharable Security Scanner (`sharablework/scanner`)
 
 A standalone security scanner for vibe-coded apps built on **Lovable, Bolt, v0, Replit, and Supabase** — built as a companion utility to [Sharable](https://sharable.work).
 
@@ -37,3 +37,7 @@ pnpm typecheck
 pnpm lint
 pnpm build:web
 ```
+
+## License
+
+Licensed under the **Apache License 2.0** — see [`LICENSE`](LICENSE) and [`NOTICE`](NOTICE). Trademarks and brand assets are governed by [`TRADEMARKS.md`](TRADEMARKS.md). Contributions require agreeing to [`CLA.md`](CLA.md) (see [`CONTRIBUTING.md`](CONTRIBUTING.md)).

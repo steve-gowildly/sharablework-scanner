@@ -2,6 +2,7 @@
 	"name": "@sharable/lovable",
 	"version": "0.1.0",
 	"private": true,
+	"license": "Apache-2.0",
 	"type": "module",
 	"description": "Dedicated Lovable adapter: MCP client (mcp.lovable.dev), REST client (api.lovable.dev/v1), read-only DB introspection, OAuth & test fake",
 	"exports": {

@@ -174,7 +174,7 @@ function sendJson(res: ServerResponse, status: number, body: unknown) {
  * Deterministic in-process Fake Lovable Server speaking both:
  * - Lovable MCP Streamable HTTP JSON-RPC (`POST /mcp`)
  * - Lovable REST API (`GET /v1/*`)
- * Mirrors `UNLOVABLE_FAKE_GITHUB=1` in `ds0-platform`.
+ * Mirrors `SHARABLE_FAKE_GITHUB=1` in `sharablework/platform`.
  */
 export class FakeLovableServer {
 	private server: Server | null = null;

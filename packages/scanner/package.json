@@ -2,6 +2,7 @@
 	"name": "@sharable/scanner",
 	"version": "0.1.0",
 	"private": true,
+	"license": "Apache-2.0",
 	"type": "module",
 	"description": "3-layer security scanner for vibe-coded apps with Sharable mitigation mapping and SARIF/JSON/Markdown reporters",
 	"exports": {

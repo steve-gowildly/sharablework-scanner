@@ -2,6 +2,7 @@
 	"name": "@sharable/scanner-web",
 	"version": "0.1.0",
 	"private": true,
+	"license": "Apache-2.0",
 	"type": "module",
 	"description": "Standalone Sharable Security Scanner website (AWS Amplify static build)",
 	"scripts": {

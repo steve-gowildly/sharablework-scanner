@@ -2,6 +2,7 @@
 	"name": "@sharable/app-ir",
 	"version": "0.1.0",
 	"private": true,
+	"license": "Apache-2.0",
 	"type": "module",
 	"description": "Shared normalized App Intermediate Representation (AppIR) and source ingestors",
 	"exports": {

@@ -2,6 +2,7 @@
 	"name": "@sharable/scanner-cli",
 	"version": "0.1.0",
 	"private": true,
+	"license": "Apache-2.0",
 	"type": "module",
 	"description": "Standalone CLI for Sharable Security Scanner (supports Free/Pro Lovable localhost OAuth + CI SARIF)",
 	"bin": {
