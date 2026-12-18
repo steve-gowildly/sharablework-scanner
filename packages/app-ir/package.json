@@ -1,0 +1,13 @@
+{
+	"name": "@sharable/app-ir",
+	"version": "0.1.0",
+	"private": true,
+	"type": "module",
+	"description": "Shared normalized App Intermediate Representation (AppIR) and source ingestors",
+	"exports": {
+		".": "./src/index.ts"
+	},
+	"dependencies": {
+		"zod": "catalog:"
+	}
+}

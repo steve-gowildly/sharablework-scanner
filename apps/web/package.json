@@ -1,0 +1,23 @@
+{
+	"name": "@sharable/scanner-web",
+	"version": "0.1.0",
+	"private": true,
+	"type": "module",
+	"description": "Standalone Sharable Security Scanner website (AWS Amplify static build)",
+	"scripts": {
+		"dev": "vite",
+		"build": "vite build",
+		"preview": "vite preview"
+	},
+	"dependencies": {
+		"@sharable/scanner": "workspace:*",
+		"react": "catalog:",
+		"react-dom": "catalog:"
+	},
+	"devDependencies": {
+		"@types/react": "catalog:",
+		"@types/react-dom": "catalog:",
+		"@vitejs/plugin-react": "catalog:",
+		"vite": "catalog:"
+	}
+}

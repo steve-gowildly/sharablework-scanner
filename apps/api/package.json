@@ -1,0 +1,21 @@
+{
+	"name": "@sharable/scanner-api",
+	"version": "0.1.0",
+	"private": true,
+	"type": "module",
+	"description": "Stateless Hono API for Sharable Security Scanner (AWS Lambda + local Node server)",
+	"scripts": {
+		"dev": "tsx watch src/dev.ts"
+	},
+	"exports": {
+		".": "./src/app.ts"
+	},
+	"dependencies": {
+		"@hono/node-server": "catalog:",
+		"@sharable/app-ir": "workspace:*",
+		"@sharable/lovable": "workspace:*",
+		"@sharable/scanner": "workspace:*",
+		"hono": "catalog:",
+		"zod": "catalog:"
+	}
+}

@@ -1,0 +1,15 @@
+{
+	"name": "@sharable/lovable",
+	"version": "0.1.0",
+	"private": true,
+	"type": "module",
+	"description": "Dedicated Lovable adapter: MCP client (mcp.lovable.dev), REST client (api.lovable.dev/v1), read-only DB introspection, OAuth & test fake",
+	"exports": {
+		".": "./src/index.ts"
+	},
+	"dependencies": {
+		"@modelcontextprotocol/sdk": "catalog:",
+		"@sharable/app-ir": "workspace:*",
+		"zod": "catalog:"
+	}
+}

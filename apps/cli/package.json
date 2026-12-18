@@ -1,0 +1,15 @@
+{
+	"name": "@sharable/scanner-cli",
+	"version": "0.1.0",
+	"private": true,
+	"type": "module",
+	"description": "Standalone CLI for Sharable Security Scanner (supports Free/Pro Lovable localhost OAuth + CI SARIF)",
+	"bin": {
+		"sharable-scan": "./src/bin.ts"
+	},
+	"dependencies": {
+		"@sharable/app-ir": "workspace:*",
+		"@sharable/lovable": "workspace:*",
+		"@sharable/scanner": "workspace:*"
+	}
+}

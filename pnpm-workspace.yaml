@@ -1,0 +1,21 @@
+packages:
+  - packages/*
+  - apps/*
+
+# Never install a version published less than 3 days ago (supply-chain guard).
+minimumReleaseAge: 4320
+
+allowBuilds:
+  esbuild: true
+
+catalog:
+  "@hono/node-server": "^1.19.0"
+  "@modelcontextprotocol/sdk": "^1.32.2"
+  "@types/react": "19.2.17"
+  "@types/react-dom": "19.2.3"
+  "@vitejs/plugin-react": "^5.0.0"
+  "hono": "^4.13.16"
+  "react": "19.2.8"
+  "react-dom": "19.2.8"
+  "vite": "8.3.4"
+  "zod": "^4.6.7"
